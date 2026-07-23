@@ -60,3 +60,24 @@ h1{
 .cell:hover {
     background: #334155;
 }
+
+#restart{
+
+    margin-top: 30px;
+    padding: 12px 25px;
+
+
+    border: none;
+    border-radius: 8px;
+
+    background: #22c55e;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#restart:hover{
+    background: #16a34a;
+}
