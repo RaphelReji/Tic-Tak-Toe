@@ -30,5 +30,20 @@ function cellClicked(){
     currentPlayerPlayer = currentPlayer ==="X"?"O":"X";
 
     statusText.textContent = `Player ${currentPlayer}'s Turn`;
+}
 
+
+function restartGame(){
+    currentPlayer="X";
+    gameActive =true;
+
+    for(let i =0;i<board.length;i++){
+        board[i] ="";
+    }
+
+    cells.forEach(cell =>{
+        cell.textContent =""; c
+    });
+
+    statusText.textContent ="player X's Turn";
 }
