@@ -37,12 +37,12 @@ function restartGame(){
     currentPlayer="X";
     gameActive =true;
 
-    for(let i =0;i<board.length;i++){
+    for(let i =0;i< board.length;i++){
         board[i] ="";
     }
 
     cells.forEach(cell =>{
-        cell.textContent =""; c
+        cell.textContent =""; 
     });
 
     statusText.textContent ="player X's Turn";
