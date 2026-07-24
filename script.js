@@ -3,7 +3,7 @@ const statusText =document.querySelector(".status");
 const restartBtn = document.getElementById("restart");
 
 
-let currentPlayer = "x";
+let currentPlayer = "X";
 let gameActive = true;
 
 const board = ["", "", "", "", "", "", "", "", ""];
@@ -15,11 +15,11 @@ cells.forEach(cell=>{
 
 restartBtn.addEventListener("click",restartGame);
 
-function cellClicked(){
+function cellClicked() {
     const index = this.dataset.index;
 
 
-    if(board[index]!==""||!gameActive){
+   if (board[index] !== "" || !gameActive) {
         return;
     }
 
@@ -27,7 +27,7 @@ function cellClicked(){
     this.textContent = currentPlayer;
 
 
-    currentPlayerPlayer = currentPlayer ==="X"?"O":"X";
+    currentPlayer = currentPlayer ==="X"?"O":"X";
 
     statusText.textContent = `Player ${currentPlayer}'s Turn`;
 }
