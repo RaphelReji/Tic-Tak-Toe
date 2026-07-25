@@ -97,3 +97,28 @@ h1{
     font-weight: bold;
     min-width: 100px;
 }
+a{
+    width: 90PX;
+    text-decoration: none;
+    padding: 25px;
+    color: rgb(0, 0, 0);
+    background-color: #ffffff;
+    border-radius: 25px;
+    margin-left: 40px;
+    font-family: cursive;
+    font-weight: bold;
+    transition: 0.5s;
+
+}
+a:hover{
+    color: white;
+    background-color: black;
+    transform: scale(1.03);
+}
+
+.nav-links{
+    transition: 0.5s;
+}
+.nav-links:hover{
+    transform: scale(1.05);
+}
