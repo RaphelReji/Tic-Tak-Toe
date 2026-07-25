@@ -42,10 +42,53 @@ function cellClicked() {
     board[index] =currentPlayer;
     this.textContent = currentPlayer;
 
+    
+    checkWinner();
 
-    currentPlayer = currentPlayer ==="X"?"O":"X";
+    if (gameActive) {
+        currentPlayer = currentPlayer === "X" ? "O" : "X";
+        statusText.textContent = `Player ${currentPlayer}'s Turn`;
+    }
+}
 
-    statusText.textContent = `Player ${currentPlayer}'s Turn`;
+function checkWinner() {
+    let winnerFound = false;
+
+    winPatterns.forEach(pattern => {
+        const [a, b, c] = pattern;
+
+        if (
+            board[a] &&
+            board[a] === board[b] &&
+            board[a] === board[c]
+        ) {
+            winnerFound = true;
+
+            gameActive = false;
+
+            statusText.textContent = ` Player ${board[a]} Wins!`;
+
+            if(board[a]==="X"){
+                xScore++;
+                xScoreText.textContent = xScore;
+      }
+      else {
+        oScore++;
+        oScoreText.textContent =oScore;
+      }
+
+            cells[a].style.backgroundColor = "#22c55e";
+            cells[b].style.backgroundColor = "#22c55e";
+            cells[c].style.backgroundColor = "#22c55e";
+        }
+    });
+
+    if (!winnerFound && !board.includes("")) {
+        gameActive = false;
+        statusText.textContent = " It's a Draw!";
+        drawScore++;
+drawScoreText.textContent = drawScore;
+    }
 }
 
 
@@ -64,3 +107,14 @@ function restartGame(){
 
     statusText.textContent ="player X's Turn";
 }
+
+const xScoreText = document.getElementById("xScore");
+const oScoreText = document.getElementById("oScore");
+const drawScoreText = document.getElementById("drawScore");
+
+
+let xScore = 0;
+let oScore = 0;
+let drawScore =0;
+
+
