@@ -21,18 +21,19 @@ body{
 }
 
 h1{
-
+    color: rgb(124, 218, 255);
     font-style: 3rem;
     margin-bottom: 10px;
 }
 
 .status {
+    color: rgba(211, 214, 16, 0.87);
     font-size: 1.2rem;
     margin-bottom: 25px;
 }
 
 .board{
-
+    
     display: grid;
     grid-template-columns: repeat(3,110px);
     grid-template-rows: repeat(3,110px);
