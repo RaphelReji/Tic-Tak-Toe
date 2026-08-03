@@ -1,6 +1,18 @@
 body{
-    background-color: blanchedalmond;
+    background:linear-gradient(-90deg,
+    #04d3c2,
+    #fcf801,
+    #c20707,
+    #6ef102fd);
+    background-size: 400% 400%;
+    animation: bgAnimation 10s ease infinite;
     color: black;
+    transition: 0.3s ease;
+}
+@keyframes bgAnimation{
+     0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
 }
 
 .nav-links{
