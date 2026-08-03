@@ -79,12 +79,7 @@ a{
     background-color: rgb(223, 69, 69);
     color: black;
 }
-#XOX{
-    font-family: monospace;
-    font-size: 50PX;
-    font-weight: 400;
-    
-}
+
 
 .home{
     border: solid 2px black;
@@ -92,6 +87,49 @@ a{
     border-radius: 20px;
     background-color: bisque;
 }
-.home{
+.home:hover{
+    background-color:rgb(214, 192, 164);
+}
+
+#XOX{
+    font-family: monospace;
+    font-size: 50PX;
+    font-weight: 400;
+    margin-bottom: 0;
     
+}
+.XXX{
+    text-decoration: none;
+}
+.x1:hover{
+    .XXX{
+        text-decoration: line-through;
+    }
+    .xt{
+        color: rgb(250, 247, 247);
+    }
+    .px{
+         color: rgb(0, 0, 0);
+    }
+}
+.x1{
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    margin-bottom: 30px;
+    margin-top: 40px;
+}
+.xt{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+
+.px{
+color: rgb(250, 248, 248);
+font-family: monospace;
 }
