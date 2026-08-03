@@ -6,9 +6,9 @@
 
 body{
     font-family: Arial,sans-serif;
-    background: #0f172a;
+    background: #091733;
     color: white;
-
+    font-family: 'Courier New', Courier, monospace;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -65,21 +65,19 @@ h1{
 
     margin-top: 30px;
     padding: 12px 25px;
-
-
     border: none;
     border-radius: 8px;
-
-    background: #22c55e;
-    color: white;
+    font-family: cursive;
+    background: #fdfdfd38;
+    border: solid 2px white;
+    color: rgb(247, 231, 9);
     font-size: 1rem;
     cursor: pointer;
-
     transition: 0.3s;
 }
 
 #restart:hover{
-    background: #16a34a;
+    background: #0841bb;
 }
 
 .scoreboard{
@@ -97,28 +95,22 @@ h1{
     font-weight: bold;
     min-width: 100px;
 }
-a{
-    width: 90PX;
-    text-decoration: none;
-    padding: 25px;
-    color: rgb(0, 0, 0);
-    background-color: #ffffff;
-    border-radius: 25px;
-    margin-left: 40px;
-    font-family: cursive;
+.guide1{
+    font-family: monospace;
     font-weight: bold;
-    transition: 0.5s;
-
-}
-a:hover{
-    color: white;
-    background-color: black;
-    transform: scale(1.03);
+    font-size: 18px;
+    text-decoration: none;
+   color: white;
+   
 }
 
-.nav-links{
-    transition: 0.5s;
+.guidebtn{
+    padding: 15px;
+    background-color: #1e2b44;
+   margin-left: 30px;
+   transition: 0.3s;
 }
-.nav-links:hover{
+.guidebtn:hover{
+    background-color: rgb(241, 110, 110);
     transform: scale(1.05);
 }

@@ -1,16 +1,17 @@
 body{
     color: rgb(255, 254, 254);
     background-color: rgb(216, 213, 213);
-   
 }
+
 header{
     text-align: center;
-    color: black;
-    
+    color: black;  
 }
+
 header h1{
     text-decoration: underline 2px ;
 }
+
 .CARD{
     text-align: center;
     background-color: rgba(10, 10, 10, 0.76);
@@ -21,14 +22,17 @@ header h1{
     padding: 30PX;
     transition: 0.3S;
 }
+
 .CARD:HOVER{
     background-color: rgba(10, 10, 10, 0.89);
     transform: scale(1.03);
 }
+
 .CARD div{
     font-size: 20PX;
     font-family: monospace;
 }
+
 #a1{
     background-image: url(images/btbg.png);
     background-position: center;
@@ -47,26 +51,28 @@ header h1{
     border: solid rgb(150, 142, 142);
     transition: .3s;
 }
+
 #a1:hover{
     color: rgb(128, 145, 240);
     transform: scale(1.04);
     text-transform: uppercase;
-   
 }
+
 .nav-links{
     display: flex;
     gap: 30px;
 }
+
 nav{
     background-color: rgba(0, 0, 0, 0.836);
    border-radius: 30px;
    padding:10px;
-   margin-top: 0%;
-   
+   margin-top: 0%;   
 }
+
 a{
     text-decoration: none;
-    color: rgb(255, 253, 253);
+    color: black;
     font-family: cursive;
     gap: 30px;
     margin-left: 20px;
@@ -76,25 +82,29 @@ a{
     display: flex;
     gap: 30px;
 }
+
 .btnlight{
     background-color: aqua;
     border-radius: 20px;
     font-size: large;
 }
+
 .btnlight:hover{
     background-color: rgb(223, 69, 69);
     color: black;
 }
+
 #XOX{
     font-family: monospace;
     font-size: 50PX;
     font-weight: 400;
     margin-bottom: 0;
-    
 }
+
 .XXX{
     text-decoration: none;
 }
+
 .x1:hover{
     .XXX{
         text-decoration: line-through;
@@ -106,6 +116,7 @@ a{
          color: rgb(216, 213, 213);
     }
 }
+
 .x1{
     margin-left: auto;
     margin-right: auto;
@@ -113,6 +124,7 @@ a{
     margin-bottom: 30px;
     margin-top: 40px;
 }
+
 .xt{
     font-family: 'Courier New', Courier, monospace;
     font-weight: 600;
@@ -127,13 +139,16 @@ a{
 color: black;
 font-family: monospace;
 }
+
 .home{
+    
     border: solid 2px black;
     padding: 5px;
     border-radius: 20px;
     background-color: bisque;
     
 }
+
 .home:hover{
     background-color:rgb(214, 192, 164);
 }
