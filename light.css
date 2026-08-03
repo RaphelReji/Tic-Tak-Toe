@@ -1,10 +1,11 @@
 body{
-    color: rgb(255, 255, 255);
-    background-color: black;
+    color: rgb(255, 254, 254);
+    background-color: rgb(255, 255, 255);
    
 }
 header{
     text-align: center;
+    color: black;
 }
 header P{
     font-size: 30PX;
@@ -12,7 +13,7 @@ header P{
 }
 .CARD{
     text-align: center;
-    background-color: rgba(44, 44, 43, 0.705);
+    background-color: rgba(10, 10, 10, 0.76);
     width: 60%;
     margin-left: auto;
     margin-right: auto;
@@ -31,8 +32,8 @@ header P{
     margin-right:auto ;
    margin-top: 30px;
     text-decoration: none;
-    background-color: white;
-    color: rgb(250, 248, 248);
+    background-color: rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
     padding: 15px;
     font-family: monospace;
     font-weight: bold;
@@ -52,7 +53,7 @@ header P{
     gap: 30px;
 }
 nav{
-    background-color: white;
+    background-color: rgb(0, 0, 0);
    border-radius: 30px;
    padding:10px;
    margin-top: 0%;
@@ -60,7 +61,7 @@ nav{
 }
 a{
     text-decoration: none;
-    color: black;
+    color: rgb(255, 253, 253);
     font-family: cursive;
     gap: 30px;
     margin-left: 20px;

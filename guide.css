@@ -85,3 +85,13 @@ a{
     font-weight: 400;
     
 }
+
+.home{
+    border: solid 2px black;
+    padding: 5px;
+    border-radius: 20px;
+    background-color: bisque;
+}
+.home{
+    
+}
