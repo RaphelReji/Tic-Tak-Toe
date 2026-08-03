@@ -115,3 +115,44 @@ h1{
     background-color: rgb(241, 110, 110);
     transform: scale(1.05);
 }
+
+
+#themeToggle{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.25);
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+body.light{
+    background: linear-gradient(
+        -45deg,
+        #d3eb00,
+        #f9fafa,
+        #f3f3f3,
+        #bbaca7
+    );
+    background-size: 400% 400%;
+    animation: bgAnimation 10s ease infinite;
+    
+}
+body.light h1{
+    color: black;
+}
+body.light .status{
+    color: black;
+}
+
+
+body.light #themeToggle{
+    background: #333;
+    color: white;
+}

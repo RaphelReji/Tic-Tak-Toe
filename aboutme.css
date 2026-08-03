@@ -1,0 +1,43 @@
+body{
+    background-color: blanchedalmond;
+    color: black;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+
+nav{
+    background-color: rgba(0, 0, 0, 0.836);
+   border-radius: 30px;
+   padding:10px;
+   margin-top: 0%;   
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-family: cursive;
+    gap: 30px;
+    margin-left: 20px;
+}
+
+.nav1{
+    display: flex;
+    gap: 30px;
+}
+
+
+.home{
+    
+    border: solid 2px black;
+    padding: 5px;
+    border-radius: 20px;
+    background-color: bisque;
+    
+}
+
+.home:hover{
+    background-color:rgb(214, 192, 164);
+}
