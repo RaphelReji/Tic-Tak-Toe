@@ -1,0 +1,87 @@
+body{
+    color: rgb(255, 255, 255);
+    background-color: black;
+   
+}
+header{
+    text-align: center;
+}
+header P{
+    font-size: 30PX;
+    
+}
+.CARD{
+    text-align: center;
+    background-color: rgba(44, 44, 43, 0.705);
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20PX;
+    padding: 30PX;
+}
+.CARD div{
+    font-size: 20PX;
+    font-family: monospace;
+}
+#a1{
+    background-image: url(images/btbg.png);
+    background-position: center;
+    background-size: cover;
+    margin-left: auto;
+    margin-right:auto ;
+   margin-top: 30px;
+    text-decoration: none;
+    background-color: white;
+    color: rgb(250, 248, 248);
+    padding: 15px;
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 30px;
+    border-radius: 20px;
+    border: solid rgb(150, 142, 142);
+    transition: .3s;
+}
+#a1:hover{
+    color: lightcoral;
+    transform: scale(1.04);
+    text-transform: uppercase;
+   
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+nav{
+    background-color: white;
+   border-radius: 30px;
+   padding:10px;
+   margin-top: 0%;
+   
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-family: cursive;
+    gap: 30px;
+    margin-left: 20px;
+}
+
+.nav1{
+    display: flex;
+    gap: 30px;
+}
+.btnlight{
+    background-color: aqua;
+    border-radius: 20px;
+    font-size: large;
+}
+.btnlight:hover{
+    background-color: rgb(223, 69, 69);
+    color: black;
+}
+#XOX{
+    font-family: monospace;
+    font-size: 50PX;
+    font-weight: 400;
+    
+}
