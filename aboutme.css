@@ -77,24 +77,6 @@ a{
     font-size:18px;
 }
 
-.pet{
-    background-color: rgb(255, 255, 255);
-    width: fit-content;
-    margin-left: auto;
-    margin-right: auto;
-    border-radius: 25px;
-}
-
-.petimg{
-    margin-top: 10px;
-    width: 55px;
-}
-
-.petp{
-    font-size: 14px;
-    padding: 10px;
-}
-
 .text{
     background-color: burlywood;
     padding: 10px;
@@ -113,13 +95,16 @@ a{
 .project{
     align-items: center;
     background-color: white;
-    font-family: cursive;
+    font-family: monospace;
     width: fit-content;
     text-align: center;
     padding: 20px;
     margin-left: auto;
     margin-right: auto;
+    margin-top: 20px;
     border-radius: 20px;
+    font-size: 25px;
+    line-height: 40px;
 }
 
 .links{
@@ -135,7 +120,14 @@ a{
     background-color: yellow;
     padding: 10px;
     border-radius: 20px;
+    font-size: 22px;
+    transition: 0.3s;
     
+}
+
+.link:hover{
+  background-color: #fff;
+  
 }
 
 .link1{
@@ -143,4 +135,77 @@ a{
     color: white;
     padding: 10px;
     border-radius: 20px;
+    font-size: 22px;
+    transition: 0.3s;
+}
+.link1:hover{
+    background-color: white;
+    color: black;
+}
+
+.a{
+    transition: 0.3s;
+}
+.a:hover{
+    transform: scale(1.03);
+}
+
+.abouthackclub{
+    text-align: center;
+    font-family:  monospace;
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+    background-color: rgba(255, 255, 255, 0.781);
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 60px;
+    padding: 10px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.abouthackclub:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+.hch{
+    font-family: cursive;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+
+.pet{
+    background-color: white;
+    width: min-content;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    width: 100px;
+    border-radius: 10px;
+}
+.pet p{
+    text-align: center;
+  font-family: cursive;
+  text-decoration: underline;
+}
+
+.petimg{
+    width: 55px;
+   padding: 10px;
+   margin-left: 10px;
+}
+
+.pettext{
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+
+.petp{
+    text-align: center;
+    font-family: monospace;
+   
 }
