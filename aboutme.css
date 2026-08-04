@@ -105,8 +105,11 @@ a{
     border-radius: 20px;
     font-size: 25px;
     line-height: 40px;
+    transition: 0.3s;
 }
-
+.project:hover{
+    transform: scale(1.04);
+}
 .links{
     display: flex;
     width: fit-content;
@@ -185,6 +188,10 @@ a{
     margin-top: 50px;
     width: 100px;
     border-radius: 10px;
+    transition: 0.3s;
+}
+.pet:hover{
+    transform: scale(1.04);
 }
 .pet p{
     text-align: center;

@@ -1,35 +1,29 @@
 # Tic-Tak-Toe
 
-# Guess-the-Number
-
-This is my one of my favorite project.It is a web based game.Takes me a long time to complete it but good things take time.
-I bulid the project for hackclub's macondo ysws program.Its very fun and cool to participate in this program.
-This Project teaches me lot of things.
-Thank you for viewing 
+This is my one of the first projects i doing. I am trying to learn some development lang likes HTML,CSS,JS,PY etc... .But due to time promblems i can' learn it totally.I learned some basics of all and i done this project.I am so proud to complete this.This project takes me alot of time because of learning dev lang that doesn't matter because good things takes time.here is the link to view the project [click](https://hackclub.com/)
 
 ---
 
 ##  About
 
-This is a number guessing game made using HTML, CSS, and JavaScript. 
-Players choose a difficulty level and try to guess the correct number before running out of attempts.
-This is simple game not very complex.Its super cool to play this game.
-- HOW THE GAME WORKS-it has three different levels and every attempt a unique secret no is generated(without js it cann't be done)  
-
+This is web-based tic-tak-toe game with lot of features.This game structure is like normal tic-tak-toe but i added nice UI and its shows the score and its a double player game.You can play this with your friends until the browser cathes the fire
 
 
 ---
 
 # Features
 
-- It has dark mode and light mod(refresh the browser-the data saved in local storage)
-- Score card
-- Three difficulties
-- Winning animation
+-  Has dark mode and light mod(refresh the browser-the data saved in local storage)
+- Score card(including draw score)
+- Winning blocks turns green
+- Normal tic-tak-toe rules
+- User friendly
 - A guide
+- Guide also have theme modes
+- In guide a about me page is added
 - Live background
 - Cool Animation added in the guide also
-- mobile web browser size support to
+
 
 ---
 
@@ -43,14 +37,14 @@ This is simple game not very complex.Its super cool to play this game.
 
 ##  How to Play
 
-- CLICK THE "HOW TO PLAY" BUTTON TO VIEW THE GUIDE and play
+- Click the "guide" to view the guide to play
 
 
 ## Screenshots
 
-![Home](./images/HOME.png)
+![Home](./images/readme/tic2.png)
 
-![Guide](./images/GUIDE.png)
+![Guide](./images/readme/tic1.png)
 
 ---
 
@@ -58,13 +52,15 @@ This is simple game not very complex.Its super cool to play this game.
 
 - Better UI
 - Sound effects
-- More levels
+- playing with bot
+- use images instead of x&o
+- real game in itich
 
 ---
 
 ##  License
 
-This project is open source and available under the MIT License.
+ MIT License-you can do whatever with it.
 
 ## AT LAST
 
