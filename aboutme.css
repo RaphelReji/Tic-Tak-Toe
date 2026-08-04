@@ -1,20 +1,6 @@
 body{
-    background:linear-gradient(-90deg,
-    #04d3c2,
-    #fcf801,
-    #c20707,
-    #6ef102fd);
-    background-size: 400% 400%;
-    animation: bgAnimation 10s ease infinite;
-    color: black;
-    transition: 0.3s ease;
+   background-color: burlywood;
 }
-@keyframes bgAnimation{
-     0%{background-position: 0% 50%;}
-    50%{background-position: 100% 50%;}
-    100%{background-position: 0% 50%;}
-}
-
 .nav-links{
     display: flex;
     gap: 30px;
@@ -52,4 +38,109 @@ a{
 
 .home:hover{
     background-color:rgb(214, 192, 164);
+}
+.card{
+ background:linear-gradient(-90deg,
+    #04d3c2,
+    #fcf801,
+    #c20707);
+    background-size: 400% 400%;
+    animation: bgAnimation 10s ease infinite;
+    color: black;
+    transition: 0.3s ease;
+    text-align: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 40px;
+    border-radius: 20px;
+}
+@keyframes bgAnimation{
+     0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+}
+
+
+.headline{
+    font-family: monospace;
+    font-size: 45px;
+    text-align: center;
+}
+.hr1{
+    border: 1px solid black;
+}
+
+.text{
+    font-family: cursive;
+    text-align: center;
+    font-size:18px;
+}
+
+.pet{
+    background-color: rgb(255, 255, 255);
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px;
+}
+
+.petimg{
+    margin-top: 10px;
+    width: 55px;
+}
+
+.petp{
+    font-size: 14px;
+    padding: 10px;
+}
+
+.text{
+    background-color: burlywood;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.text:hover{
+    background-color: rgb(235, 196, 145);
+}
+
+.text2{
+    text-align: center;
+}
+
+.project{
+    align-items: center;
+    background-color: white;
+    font-family: cursive;
+    width: fit-content;
+    text-align: center;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+}
+
+.links{
+    display: flex;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.link{
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 20px;
+    
+}
+
+.link1{
+    background-color: #f35151;
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
 }
