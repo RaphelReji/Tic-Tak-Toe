@@ -6,7 +6,7 @@
 
 body{
     font-family: Arial,sans-serif;
-    background-image: url(images/job562-nunoon-10.jpg);
+    background-image: url(images/circlebg.jpg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -23,13 +23,13 @@ body{
 }
 
 h1{
-    color: rgb(124, 218, 255);
+    color: rgb(7, 7, 7);
     font-style: 3rem;
     margin-bottom: 10px;
 }
 
 .status {
-    color: rgba(211, 214, 16, 0.87);
+    color: rgba(17, 34, 44, 0.87);
     font-size: 1.2rem;
     margin-bottom: 25px;
 }
@@ -70,17 +70,18 @@ h1{
     padding: 12px 25px;
     border: none;
     border-radius: 8px;
-    font-family: cursive;
-    background: #fdfdfd38;
+    font-family:  monospace;
+    font-weight:500;
+    background: #fbff02;
     border: solid 2px white;
-    color: rgb(247, 231, 9);
-    font-size: 1rem;
+    color: rgb(3, 3, 3);
+    font-size: 1.1rem;
     cursor: pointer;
     transition: 0.3s;
 }
 
 #restart:hover{
-    background: #0841bb;
+    background: #08bb35ec;
 }
 
 .scoreboard{
@@ -92,7 +93,8 @@ h1{
 }
 
 .scoreboard div{
-    background: #1e293b;
+    background: rgb(233, 200, 159);
+    color: black;
     padding: 12px 18px;
     border-radius: 10px;
     font-weight: bold;
@@ -109,12 +111,12 @@ h1{
 
 .guidebtn{
     padding: 15px;
-    background-color: #1e2b44;
+    background-color: rgb(163, 139, 109);
    margin-left: 30px;
    transition: 0.3s;
 }
 .guidebtn:hover{
-    background-color: rgb(241, 110, 110);
+    background-color: rgb(105, 90, 71);
     transform: scale(1.05);
 }
 
@@ -135,10 +137,10 @@ h1{
 
 
 body.light{
-    background-image: url(images/e1a18d17-d153-4d3e-8044-b18fdfb0bb66.jpg);
-    background-repeat: repeat;
-    background-size: 400px;
+    background-image: url(images/groupbg.jpg);
+    background-repeat: no-repeat;
     background-position: center;
+    background-size: cover;
     
 }
 

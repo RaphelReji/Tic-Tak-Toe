@@ -128,9 +128,9 @@ document.getElementById("themeToggle");
 if (localStorage.getItem("theme") === "light") {
 
     document.body.classList.add("light");
-    themeBtn.textContent = "🌙";
+    themeBtn.textContent = "😸";
 } else {
-    themeBtn.textContent = "☀️";
+    themeBtn.textContent = "🐈";
 }
 
 themeBtn.addEventListener("click", () => {
@@ -140,11 +140,11 @@ themeBtn.addEventListener("click", () => {
     if (document.body.classList.contains("light")) {
 
         localStorage.setItem("theme", "light");
-        themeBtn.textContent = "🌙";
+        themeBtn.textContent = "😸";
 
     } else {
 
         localStorage.setItem("theme", "dark");
-        themeBtn.textContent = "☀️";
+        themeBtn.textContent = "🐈";
     }
 });
