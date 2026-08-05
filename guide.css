@@ -29,7 +29,7 @@ header P{
 }
 
 #a1{
-    background-image: url(images/btbg.png);
+    background-image: url(images/pawsbg.jpg);
     background-position: center;
     background-size: cover;
     margin-left: auto;
@@ -37,7 +37,7 @@ header P{
    margin-top: 30px;
     text-decoration: none;
     background-color: white;
-    color: rgb(250, 248, 248);
+    color: rgb(0, 0, 0);
     padding: 15px;
     font-family: monospace;
     font-weight: bold;

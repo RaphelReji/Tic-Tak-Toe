@@ -126,7 +126,7 @@ h1{
     height: 60px;
     border-radius: 50%;
     border: none;
-    background: rgba(255,255,255,0.25);
+    background: rgba(5, 5, 5, 0.411);
     color: white;
     font-size: 24px;
     display: flex;
@@ -143,4 +143,3 @@ body.light{
     background-size: cover;
     
 }
-
