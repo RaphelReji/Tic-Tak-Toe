@@ -3,7 +3,7 @@ const statusText = document.querySelector(".status");
 const restartBtn = document.getElementById("restart");
 
 
-let currentPlayer = "X";
+let currentPlayer = "🐶";
 let gameActive = true;
 
 const board = ["", "", "", "", "", "", "", "", ""];
@@ -46,7 +46,7 @@ function cellClicked() {
     checkWinner();
 
     if (gameActive) {
-        currentPlayer = currentPlayer === "X" ? "O" : "X";
+        currentPlayer = currentPlayer === "🐶" ? "😸" : "🐶";
         statusText.textContent = `Player ${currentPlayer}'s Turn`;
     }
 }
@@ -68,7 +68,7 @@ function checkWinner() {
 
             statusText.textContent = ` Player ${board[a]} Wins!`;
 
-            if(board[a]==="X"){
+            if(board[a]==="🐶"){
                 xScore++;
                 xScoreText.textContent = xScore;
       }
@@ -93,7 +93,7 @@ drawScoreText.textContent = drawScore;
 
 
 function restartGame(){
-    currentPlayer="X";
+    currentPlayer="🐶";
     gameActive =true;
 
     for(let i =0;i< board.length;i++){
@@ -105,7 +105,7 @@ function restartGame(){
         cell.style.backgroundColor = "#1e293b";
     });
 
-    statusText.textContent ="player X's Turn";
+    statusText.textContent ="🐶's Turn";
 }
 
 const xScoreText = document.getElementById("xScore");
