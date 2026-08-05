@@ -11,6 +11,7 @@ const board = ["", "", "", "", "", "", "", "", ""];
 
 
 // All possible winning combinations
+
 const winPatterns = [
     [0, 1, 2],
     [3, 4, 5],
@@ -102,7 +103,7 @@ function restartGame(){
 
     cells.forEach(cell =>{
         cell.textContent =""; 
-        cell.style.backgroundColor = "#1e293b";
+        cell.style.backgroundColor = "rgb(240, 211, 157)";
     });
 
     statusText.textContent ="🐶's Turn";

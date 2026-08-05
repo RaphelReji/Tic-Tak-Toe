@@ -6,14 +6,15 @@
 
 body{
     font-family: Arial,sans-serif;
-    background: linear-gradient(-90deg,#060524,rgba(0, 0, 0, 0.938),rgb(1, 28, 32));
+    background-image: url(images/job562-nunoon-10.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
     color: white;
     font-family: 'Courier New', Courier, monospace;
     display: flex;
     justify-content: center;
     align-items: center;
-    animation: bgAnimation 10s ease infinite;
-    background-size: 400% 400%;
     min-height: 100vh;
 }
 
@@ -47,7 +48,7 @@ h1{
     width: 110px;
     height: 110px;
 
-    background: #1e293b;
+    background: rgb(240, 211, 157);
     border-radius: 12px;
     display: flex;
     justify-content: center;
@@ -60,7 +61,7 @@ h1{
 }
 
 .cell:hover {
-    background: #334155;
+    background: rgb(180, 164, 136);
 }
 
 #restart{
@@ -134,43 +135,10 @@ h1{
 
 
 body.light{
-    background: linear-gradient(
-        -45deg,
-        #d3eb00,
-        #3bc0c0,
-        #eb4a4a,
-        #e9e5e4
-    );
-    background-size: 400% 400%;
-    animation: bgAnimation 10s ease infinite;
+    background-image: url(images/e1a18d17-d153-4d3e-8044-b18fdfb0bb66.jpg);
+    background-repeat: repeat;
+    background-size: 400px;
+    background-position: center;
     
 }
 
-
- body {
-   
-    color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    transition: 0.3s ease;
- }
-
- @keyframes bgAnimation {
-    0%{background-position: 0% 50%;}
-    50%{background-position: 100% 50%;}
-    100%{background-position: 0% 50%;}
- }
-body.light h1{
-    color: black;
-}
-body.light .status{
-    color: black;
-}
-
-
-body.light #themeToggle{
-    background: #333;
-    color: white;
-}
