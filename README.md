@@ -1,6 +1,6 @@
 # Tic-Tak-Toe
 
-This is my one of the first projects i doing. I am trying to learn some development lang likes HTML,CSS,JS,PY etc... .But due to time promblems i can' learn it totally.I learned some basics of all and i done this project.I am so proud to complete this.This project takes me alot of time because of learning dev lang that doesn't matter because good things takes time.here is the link to view the project [click](https://hackclub.com/)
+This is my one of the first projects i doing. I am trying to learn some development lang likes HTML,CSS,JS,PY etc... .But due to time promblems i can' learn it totally.I learned some basics of all and i done this project.I am so proud to complete this.This project takes me alot of time because of learning dev lang that doesn't matter because good things takes time.here is the link to view the project [click](https://raphelreji.github.io/Tic-Tak-Toe/)
 
 ---
 
