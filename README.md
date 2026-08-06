@@ -1,6 +1,6 @@
 # Paw-xox
 
-Paw-xox is one of my web project made using HTML,CSS,JS.This is a paw themed tic-tak-toe game.First i made this game with x and o and later i upgraded it into paw emoji's.Also maintained paw theme in background and in colours.This project is made for hackclub's macondo event.It is super cool to made this awesome website first it looking boring and normal xox game with no specific theme but after the changes i made it into a paw themed xox game not just the background but the entire game with paw emojies.Here is the link to view  [click](https://hackclub.com/)
+Paw-xox is one of my web project made using HTML,CSS,JS.This is a paw themed tic-tak-toe game.First i made this game with x and o and later i upgraded it into paw emoji's.Also maintained paw theme in background and in colours.This project is made for hackclub's macondo event.It is super cool to made this awesome website first it looking boring and normal xox game with no specific theme but after the changes i made it into a paw themed xox game not just the background but the entire game with paw emojies.Here is the link to view  [click](https://raphelreji.github.io/paw-xox/)
 
 ---
 
