@@ -10,8 +10,6 @@ const board = ["", "", "", "", "", "", "", "", ""];
 
 
 
-// All possible winning combinations
-
 const winPatterns = [
     [0, 1, 2],
     [3, 4, 5],

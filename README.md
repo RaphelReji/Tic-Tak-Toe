@@ -1,28 +1,28 @@
 # Paw-xox
 
-here is the link to view the project [click](https://hackclub.com/)
+Paw-xox is one of my web project made using HTML,CSS,JS.This is a paw themed tic-tak-toe game.First i made this game with x and o and later i upgraded it into paw emoji's.Also maintained paw theme in background and in colours.This project is made for hackclub's macondo event.It is super cool to made this awesome website first it looked boring normal xox game with no specific theme but after the changes i mad it into a paw themed xox game not just the background but the entire game with paw emojies.Here is the link to view  [click](https://hackclub.com/)
 
 ---
 
 ##  About
 
-This is web-based tic-tak-toe game with lot of features.This game structure is like normal tic-tak-toe but i added nice UI and its shows the score and its a double player game.You can play this with your friends until the browser cathes the fire
+This is web-based tic-tak-toe game with lot of features.This game structure is like normal tic-tak-toe but i added emoji's instead of x & o and its shows the score and its a double player game.Shows which player want to play,and what is the score,and who wins the game.Also added a guide to look how to play.It is a pet themed game with changable bacgrounds,two backgrounds added with same theme.
 
 
 ---
 
 # Features
-
--  Has dark mode and light mod(refresh the browser-the data saved in local storage)
-- Score card(including draw score)
+- Paw themed interface
+-  Two changable backgrounds(click on the cat emoji on the top left)
+-  Shows Score card
 - Winning blocks turns green
 - Normal tic-tak-toe rules
 - User friendly
 - A guide
-- Guide also have theme modes
+- Guide also have theme modes(only using html,css)
 - In guide a about me page is added
-- Live background
 - Cool Animation added in the guide also
+- Main xox theme cat vs dog
 
 
 ---
@@ -35,16 +35,17 @@ This is web-based tic-tak-toe game with lot of features.This game structure is l
 
 ---
 
-##  How to Play
-
-- Click the "guide" to view the guide to play
-
-
 ## Screenshots
 
-![Home](./images/readme/tic2.png)
+![Home](./images/readme/PAW1.png)
 
-![Guide](./images/readme/tic1.png)
+![Home 1](./images/readme/PAW1.5.png)
+
+![GUIDE BLACK](./images/readme/PAW2.png)
+
+![GUIDE WHITE](./images/readme/PAW3.png)
+
+![ABOUT ME](./images/readme/PAW4.png)
 
 ---
 
@@ -53,7 +54,6 @@ This is web-based tic-tak-toe game with lot of features.This game structure is l
 - Better UI
 - Sound effects
 - playing with bot
-- use images instead of x&o
 - real game in itich
 
 ---
@@ -62,6 +62,11 @@ This is web-based tic-tak-toe game with lot of features.This game structure is l
 
  MIT License-you can do whatever with it.
 
+ ## Assets used
+ copyright belong to the rightful owner.
+ - I used  images from magnify.
+  - emojies taken from google.
+
 ## AT LAST
 
-THANK YOU FOR CHECKING OUT MY PROJECT
+Thank you for checking out my web project
